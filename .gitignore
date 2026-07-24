@@ -1,0 +1,18 @@
+# OS artifacts
+*.dmp
+*.pcap
+*.pcapng
+*.raw
+*.mem
+*.vmem
+
+# Credentials / secrets
+*.key
+*.pem
+*.p12
+*.pfx
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
